@@ -18,10 +18,10 @@ function Login() {
 
                         <div className="right-login">
                             <h1>Log in</h1>
-                            <p className="login-para">
+                            <p className="login-para1">
                                 Hello, friend! I am Postfolio</p>
                                
-                                <p className="login-para">Your all-in-one content management platform</p>
+                                <p className="login-para2">Your all-in-one content management platform.</p>
                         
                             <form className="form">
                                 <input type="email" className="email" placeholder="Email"></input>
